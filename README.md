@@ -1,25 +1,14 @@
 # Startup Survivor
 
 **The project management simulation.** Five levels, sixty minutes, one product launch.
-Built for 3rd-year software engineering students.
+
 
 You are the project lead at Relay, a Series A startup building field-service scheduling for
 small trades. You have 26 weeks, £480k and five people. Every decision moves six numbers:
 budget, schedule, team health, quality, customer satisfaction and technical debt.
 You cannot maximise all of them.
 
-No build step, no dependencies, no backend. Open `index.html` and play.
 
----
-
-## Run it
-
-**Locally:** double-click `index.html`.
-
-**For a class:** drop the folder on GitHub Pages, Netlify, Cloudflare Pages or any static host.
-Each student is a separate single-player session — there is nothing shared and nothing to install.
-
-```
 startup-survivor/
 ├── index.html
 ├── css/style.css
@@ -74,28 +63,3 @@ five levels, so a class can compare two runs and explain the gap.
 | 5–40 | Students play all five levels individually |
 | 40–50 | Pairs compare reports: score, ending, and the two decisions that made the difference |
 | 50–60 | Debrief with three questions: where did estimate and actual diverge; what did your process make expensive; what would you cut with one more week |
-
-The reflection questions on the final screen are designed to be answered in pairs before the
-room discussion.
-
-## Tuning
-
-Everything a student sees lives in `js/data.js`. To change the difficulty:
-
-- `meta.capacityPoints` — room in the v1 scope (default 34)
-- `meta.budget` / `meta.weeks` — the starting constraints (480, 26)
-- `meta.valueTarget` — the value that earns full marks (700, also used in `game.js` scoring)
-- `features[].opt` / `.real` — the gap between the optimistic and likely estimate
-- `requests[].options[].fx` — the cost of every scope decision
-- `modelRule` — what Scrum and Kanban each make expensive
-
-The scoring weights are in `G.score()` in `js/game.js`, in one array, if you want to emphasise a
-different metric for your module.
-
-## Notes
-
-- Vanilla JS, classic scripts, no bundler, works from `file://`.
-- System fonts only, no images, no network calls.
-- Responsive down to tablet; the HUD wraps under 1080px.
-- Print / save report on the final screen produces a clean PDF via the browser.
-- No accounts, no analytics, no storage.
