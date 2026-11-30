@@ -8,7 +8,7 @@ small trades. You have 26 weeks, £480k and five people. Every decision moves si
 budget, schedule, team health, quality, customer satisfaction and technical debt.
 You cannot maximise all of them.
 
-
+```
 startup-survivor/
 ├── index.html
 ├── css/style.css
